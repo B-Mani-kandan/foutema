@@ -1,24 +1,66 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import NavBar from "./components/NavBar.jsx/NavBar";
+import "./App.css";
+import Home from "./components/Home/Home";
+import AboutUs from "./components/AboutUs/AboutUs";
+import Footer from "./components/Footer/Footer";
+import Contact from "./components/ContactUs/Contact";
+import ProductHome from "./components/ProductService/ProductHome/ProductHome";
+import SMT from "./components/ProductService/ProductPages/SMT";
+import FCT from "./components/ProductService/ProductPages/FCT";
+import TesterAssembly from "./components/ProductService/ProductPages/TesterAssembly";
+import Machines from "./components/ProductService/ProductPages/Machines";
+import ESDConsumables from "./components/ProductService/ProductPages/ESDConsumables";
+import ElecAssemblyEquip from "./components/ProductService/ProductPages/ElecAssemblyEquip";
+import FUJI from "./components/ProductService/ProductPages/FUJI";
+import ASM from "./components/ProductService/ProductPages/ASM";
+import Panasonic from "./components/ProductService/ProductPages/Panasonic";
+import AI from "./components/ProductService/ProductPages/AI";
+import CleaningSolution from "./components/ProductService/ProductPages/CleaningSolution";
+import CleaningMachines from "./components/ProductService/ProductPages/CleaningMachines";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Router>
+        <NavBar />
+        <Routes>
+          <Route exact path="/" element={<Home />} />
+          <Route exact path="/AboutUs" element={<AboutUs />} />
+          <Route exact path="/Contact-Us" element={<Contact />} />
+          <Route exact path="/Product-Service" element={<ProductHome />} />
+          <Route exact path="/SMT-Fixtures" element={<SMT />} />
+          <Route exact path="/FCT-Fixtures" element={<FCT />} />
+          <Route exact path="/TesterAssembly" element={<TesterAssembly />} />
+          <Route exact path="/Machines" element={<Machines />} />
+          <Route exact path="/ESD-Consumables" element={<ESDConsumables />} />
+          <Route
+            exact
+            path="/Electronic-Assembly"
+            element={<ElecAssemblyEquip />}
+          />
+          <Route exact path="/FUJI-MounterSpares" element={<FUJI />} />
+          <Route exact path="/ASM-MounterSpares" element={<ASM />} />
+          <Route
+            exact
+            path="/Panasonic-MounterSpares"
+            element={<Panasonic />}
+          />
+          <Route exact path="/AI-SpareParts" element={<AI />} />
+          <Route
+            exact
+            path="/Cleaning-Solutions"
+            element={<CleaningSolution />}
+          />
+          <Route
+            exact
+            path="/Cleaning-Machines"
+            element={<CleaningMachines />}
+          />
+        </Routes>
+        <Footer />
+      </Router>
+    </>
   );
 }
 
