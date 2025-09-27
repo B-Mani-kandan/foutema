@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import "./NavBar.css";
 import "remixicon/fonts/remixicon.css";
-import Logo from "../../assets/COMMON/FauntumLogo.webp";
+import Logo from "../../assets/COMMON/FoutemaLogo.png";
 import { Link } from "react-router-dom";
 
 const NavBar = () => {

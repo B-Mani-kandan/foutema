@@ -90,7 +90,7 @@ const Contact = () => {
         <div className="circle-small"></div>
       </div>
       <div className="contact-form">
-        <h1 style={{ color: "#037cc0", fontSize: "30px" }}>Contact Us</h1>
+        <h1 style={{ color: "#375aaa", fontSize: "30px" }}>Contact Us</h1>
         <p className="ptag">
           Any question or remarks? Just write us a message!
         </p>

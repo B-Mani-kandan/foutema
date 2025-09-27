@@ -65,7 +65,7 @@
 }
 
 .card-body:hover .card-image {
-  box-shadow: 0 4px 16px #037cc0;
+  box-shadow: 0 4px 16px #375aaa;
 }
 
 .card-footer {
@@ -81,7 +81,7 @@
   font-size: 0.75rem;
   font-weight: normal;
   color: white;
-  background-color: #037cc0;
+  background-color: #375aaa;
   border-radius: 1rem;
   text-decoration: none;
   transition: background-color 0.3s ease;
@@ -110,7 +110,7 @@
     border-color: rgba(0, 0, 0, 0.1);
   }
   50% {
-    border-color: #037cc0;
+    border-color: #375aaa;
   }
   100% {
     border-color: rgba(0, 0, 0, 0.1);

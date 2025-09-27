@@ -7,7 +7,7 @@ const AboutUs = () => {
   return (
     <section className="hero">
       <div className="hero-left">
-        <h3>Reliable Automation Solutions</h3>
+        <h3 style={{ color: "#375aaa" }}>Reliable Automation Solutions</h3>
         <p>
           Foutema Automation Technology Pvt Ltd, established in 2025 with a
           registered capital of INR 4 million, is headquartered in China and

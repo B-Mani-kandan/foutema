@@ -82,7 +82,7 @@ a {
 }
 
 .nav__logo img {
-  width: 50px;
+  width: 60px;
 }
 
 .nav__logo i {
@@ -102,7 +102,7 @@ a {
 .nav__toggle-menu,
 .nav__toggle-close {
   font-size: 1.25rem;
-  color: #037cc0;
+  color: #375aaa;
   position: absolute;
   display: grid;
   place-items: center;
@@ -138,7 +138,7 @@ a {
 }
 
 .nav__link {
-  color: #037cc0;
+  color: #375aaa;
   font-weight: var(--font-semi-bold);
   padding: 1.25rem 1.5rem;
   display: flex;
@@ -248,7 +248,7 @@ a {
   left: 15px;
   font-size: 18px;
   font-weight: 600;
-  color: #037cc0;
+  color: #375aaa;
 }
 
 @media screen and (min-width: 1118px) {
@@ -332,13 +332,13 @@ a {
 
 @media only screen and (min-width: 768px) and (max-width: 1118px) {
   .nav__link {
-    color: #037cc0;
+    color: #375aaa;
   }
 }
 
 @media only screen and (max-width: 768px) {
   .nav__link {
-    color: #037cc0;
+    color: #375aaa;
   }
   .outlined-text {
     font-size: 11px;

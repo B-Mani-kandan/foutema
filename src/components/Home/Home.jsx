@@ -20,7 +20,7 @@ const Home = () => {
             <h1
               className="contribute__title"
               balance-text=""
-              style={{ color: " #037cc0" }}
+              style={{ color: "#375aaa" }}
             >
               Precision in Motion,
               <br data-owner="balance-text" aria-hidden="true" />
@@ -55,7 +55,10 @@ const Home = () => {
           </div>
         </header>
         <section className="contribute__examples">
-          <a className="contribute__example contribute__example--article contribute__example--yvo">
+          <a
+            href="/"
+            className="contribute__example contribute__example--article contribute__example--yvo"
+          >
             <img
               alt="How Ive Lived the 4-Hour Work Week for a Decade"
               className="contribute__example-image"
@@ -66,7 +69,10 @@ const Home = () => {
               manufacturing.
             </p>
           </a>
-          <a className="contribute__example contribute__example--business contribute__example--logojoy">
+          <a
+            href="/"
+            className="contribute__example contribute__example--business contribute__example--logojoy"
+          >
             <img
               alt="Bringing visions to life,Building better products,Turning ideas into reality"
               className="contribute__example-image"
@@ -77,7 +83,10 @@ const Home = () => {
               ideas into reality
             </p>
           </a>
-          <a className="contribute__example contribute__example--article contribute__example--patrics">
+          <a
+            href="/"
+            className="contribute__example contribute__example--article contribute__example--patrics"
+          >
             <img
               alt="Stay connected with high-performance electronics."
               className="contribute__example-image"
@@ -87,7 +96,10 @@ const Home = () => {
               Stay connected with high-performance electronics.
             </p>
           </a>
-          <a className="contribute__example contribute__example--business contribute__example--discourse">
+          <a
+            href="/"
+            className="contribute__example contribute__example--business contribute__example--discourse"
+          >
             <img
               alt="Our products say it all Quality you can feel."
               className="contribute__example-image"
@@ -97,7 +109,10 @@ const Home = () => {
               Our products say it all and Quality you can feel.
             </p>
           </a>
-          <a className="contribute__example contribute__example--business contribute__example--baremetrics">
+          <a
+            href="/"
+            className="contribute__example contribute__example--business contribute__example--baremetrics"
+          >
             <img
               alt="Excellence at every step and Innovation at every turn."
               className="contribute__example-image"
@@ -120,7 +135,7 @@ const Home = () => {
             Our offerings include assembly lines, packing lines, and tooling
             clamps (fixtures).
           </p>
-          <p>At Limana, we focus on efficiency, reliability, and quality.</p>
+          <p>At Foutema, we focus on efficiency, reliability, and quality.</p>
         </section>
       </div>
       <AboutUs />
