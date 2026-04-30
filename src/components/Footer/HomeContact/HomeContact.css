@@ -9,7 +9,7 @@
 }
 
 .home-card {
-  background: #baebff;
+  background: #375aaa;
   padding: 40px;
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
@@ -24,18 +24,18 @@
 .home-title {
   font-size: 2rem;
   font-weight: 600;
-  color: #093649;
+  color: #fff;
 }
 
 .home-subtitle {
   font-size: 1.2rem;
   font-weight: bold;
-  color: #093649;
+  color: #fff;
   margin-top: 10px;
 }
 
 .home-description {
-  color: #004449;
+  color: rgb(215, 215, 215);
   max-width: 544px;
   font-size: 1rem;
   line-height: 1.8rem;

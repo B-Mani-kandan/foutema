@@ -10,7 +10,7 @@ const AboutUs = () => {
         <h3 style={{ color: "#375aaa" }}>Reliable Automation Solutions</h3>
         <p>
           Foutema Automation Technology Pvt Ltd, established in 2025 with a
-          registered capital of INR 4 million, is headquartered in China and
+          registered capital of INR 20 million, is headquartered in China and
           operates its Indian entity from Chennai. The company is expanding its
           global footprint with branches.
         </p>

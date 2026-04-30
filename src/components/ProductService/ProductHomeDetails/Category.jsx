@@ -5,7 +5,7 @@ import SMT from "../../../assets/PRODUCTSERVICE_HEAD/SMT.webp";
 import FCT from "../../../assets/PRODUCTSERVICE_HEAD/FCT.webp";
 import TESTER from "../../../assets/PRODUCTSERVICE_HEAD/TESTER.webp";
 import Machines from "../../../assets/PRODUCTSERVICE_HEAD/Machines.webp";
-import ESD from "../../../assets/PRODUCTSERVICE_HEAD/ESD.webp";
+// import ESD from "../../../assets/PRODUCTSERVICE_HEAD/ESD.webp";
 import Electronic from "../../../assets/PRODUCTSERVICE_HEAD/Electronic.webp";
 import FUJI from "../../../assets/PRODUCTSERVICE_HEAD/FUJI.webp";
 import ASM from "../../../assets/PRODUCTSERVICE_HEAD/ASM.webp";
@@ -43,13 +43,13 @@ const cardData = [
     imageUrl: `${Machines}`,
     link: "/Machines",
   },
-  {
-    id: 5,
-    title: "ESD Consumables",
-    description: "ESD Consumables prevent electrostatic discharge.",
-    imageUrl: `${ESD}`,
-    link: "/ESD-Consumables",
-  },
+  // {
+  //   id: 5,
+  //   title: "ESD Consumables",
+  //   description: "ESD Consumables prevent electrostatic discharge.",
+  //   imageUrl: `${ESD}`,
+  //   link: "/ESD-Consumables",
+  // },
   {
     id: 6,
     title: "Electronic Assembly",
